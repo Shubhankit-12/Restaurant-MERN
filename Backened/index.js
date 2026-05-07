@@ -19,7 +19,7 @@ const app = express();
 app.use(express.json());
 app.use(
   cors({
-    origin: "https://restaurant-mern-xi.vercel.app",
+    origin: "https://mern-restaurant-app-iota.vercel.app",
     credentials: true,
   }),
 );
